@@ -1,0 +1,26 @@
+# Compiled class files
+bin/
+out/
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Log files
+*.log
+
+# OS generated files
+Thumbs.db
+
+# JavaFX SDK (too large for GitHub)
+javafx-sdk-*/
